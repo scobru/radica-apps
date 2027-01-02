@@ -101,11 +101,57 @@
     {
       "id": "asocial",
       "name": "Asocial",
-      "label": "Games",
-      "what": "browser & HTML5 games, played inside posts",
+      "label": "Games & Media",
+      "what": "games, pictures, videos, music and communities; games also play inside posts",
       "group": "media",
       "key": "BhhLhAiMAcZaSEJ31Zwri59D3F3E112DY6w3J51iLJT9",
       "repo": "https://gitlab.com/porky11/asocial",
+      "author": "by porky11"
+    },
+    {
+      "id": "asocial-feed",
+      "name": "Asocial Feed",
+      "label": "Timeline",
+      "what": "a timeline of posts and works from asocial",
+      "group": "communication",
+      "key": "9wuEsBtksHJePYNQrYgAjdMKYuWmDXi2Qz3pY745bviy",
+      "author": "by porky11"
+    },
+    {
+      "id": "old-style-forum",
+      "name": "Old Style Forum",
+      "label": "Forum",
+      "what": "asocial communities as classic forum boards and threads",
+      "group": "communication",
+      "key": "AjMGbbqmiuSGUYqHqYSNnghB3XCCPZj91sm5xQwdWLyb",
+      "author": "by porky11"
+    },
+    {
+      "id": "free-browser-games",
+      "name": "Free Browser Games",
+      "label": "Games",
+      "what": "shelves of free games that play in the browser",
+      "group": "media",
+      "key": "Dcx69mbigzVGBGuDbTK91yeMRLUFHiGcrePxQTogWX6L",
+      "author": "by porky11"
+    },
+    {
+      "id": "arcade-city",
+      "name": "Arcade City",
+      "label": "3D Arcade",
+      "what": "walk through a 3D city and play the games in it",
+      "group": "media",
+      "key": "8qmUuDdyVXCnfSrq3tFP24dPsQ568KgZWpgbcXwnvECC",
+      "author": "by porky11"
+    },
+    {
+      "id": "creative-village",
+      "name": "Creative Village",
+      "label": "3D Village",
+      "what": "a 3D village where each creator has a house with their works",
+      "group": "media",
+      "key": "49vqeWunQwu5yr8RSepZd2H2gizHWrTP58n1URHUqSyN",
+      "repo": "https://gitlab.com/porky11/creative-village",
       "author": "by porky11"
     },
     {
